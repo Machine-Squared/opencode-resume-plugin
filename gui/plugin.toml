@@ -1,0 +1,10 @@
+#:schema ../node_modules/@opencode/plugin/gui-experimental/plugin.schema.json
+id = "opencode-resume"
+name = "Resume interrupted turns"
+version = "0.1.1"
+description = "Resume an interrupted assistant turn from the composer."
+entry = "init.js"
+contract = "1.21"
+capabilities = ["server-write"]
+license = "MIT"
+homepage = "https://github.com/machineonamission/opencode-resume-plugin"
