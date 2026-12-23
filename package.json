@@ -1,6 +1,6 @@
 {
   "name": "@machineonamission/opencode-resume",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "type": "module",
   "description": "Resume interrupted OpenCode sessions from the composer: one keypress continues an interrupted assistant turn on llama.cpp / OpenAI-compatible providers.",
   "license": "MIT",
